@@ -1,4 +1,4 @@
-# Projeto Back-end – API de E-commerce
+# PROJETO BACK-END – API de E-commerce
 
 API REST com **Node.js + Express + Sequelize + MySQL**, autenticação **JWT**, documentação **Swagger** e testes com **Jest**.
 
