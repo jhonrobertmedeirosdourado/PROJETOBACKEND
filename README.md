@@ -2,7 +2,7 @@
 
 API REST com **Node.js + Express + Sequelize + MySQL**, autenticação **JWT**, documentação **Swagger** e testes com **Jest**.
 
-**Equipe:** _Nome 1_, _Nome 2_, _Nome 3_
+**Equipe:** _Jhon Robert Medeiros Dourado_
 
 ## Funcionalidades
 - CRUD de **usuários**, **categorias** e **produtos** (com imagens em base64, opções e vínculo com categorias)
